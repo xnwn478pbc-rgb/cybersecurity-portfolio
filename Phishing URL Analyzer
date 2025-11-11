@@ -1,0 +1,13 @@
+Phishing URL Analyzer is a complete Python-based security tool designed to detect malicious or suspicious URLs using a combination of Threat Intelligence APIs, OSINT checks, and heuristic analysis. The project integrates VirusTotal’s reputation engine and URLScan.io to gather threat data, while also extracting advanced URL features such as entropy, domain age, TLD category, URL structure, and redirection patterns.
+
+This tool replicates real SOC analyst workflows by:
+
+Checking URL reputation across TI feeds
+
+Extracting indicators of compromise (IoCs)
+
+Analyzing URL characteristics to detect phishing patterns
+
+Generating a straightforward risk score (Safe / Suspicious / High-Risk)
+
+It is built for students, SOC analysts, and cybersecurity professionals who want to demonstrate hands-on security automation skills using Python.
